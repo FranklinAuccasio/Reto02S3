@@ -1,0 +1,146 @@
+:root {
+  margin: 0;
+  padding: 0;
+}
+
+.body {
+  text-align: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.header-container {
+  background-color: white;
+  padding: 0;
+  margin-top: 5rem;
+}
+
+.title-header {
+  font-size: 3.5em;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+span {
+  color: rgb(30, 120, 194);
+}
+
+.nav {
+  border-top: 0.1rem solid #e1e1e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.list {
+  display: flex;
+  gap: 150px;
+  list-style-type: none;
+  margin: 20px;
+  padding: 5px;
+}
+
+.nav-opt {
+  font-family: sans-serif;
+  text-decoration: none;
+  color: #3f3f3f;
+  font-size: 17px;
+  font-weight: lighter;
+  margin: 10px;
+}
+
+.img {
+  overflow: hidden;
+}
+
+.img-header {
+  width: 1905px;
+  height: 550px;
+  object-fit: cover;
+}
+
+.main {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.section-cat {
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+  display: grid;
+}
+
+.title-cat {
+  text-align: center;
+  font-size: 43px;
+}
+
+.img-cat {
+  display: block;
+}
+
+.list-cat {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.li-cat {
+  display: block;
+  padding: 1.5rem;
+  font-size: 25px;
+  text-decoration: none;
+  color: #000;
+
+  &:hover{
+    border-radius: 0 0 10px 10px;
+    color: white;
+    background-color: rgb(30, 120, 194);
+  }
+}
+
+.section-nost {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.nosotros {
+  overflow: hidden;
+  width: 1905px;
+  height: 544px;
+  display: flex;
+  background-color: rgb(30, 120, 194);
+}
+
+.img-nost {
+  width: 150%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nost-text {
+  background-color: #1477c9;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: last baseline;
+  margin: 100px;
+}
+
+.title-nost {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.p-nost {
+  font-size: 1.2rem;
+  text-align: left;
+  line-height: 1.5;
+  margin-right: 350px;
+}
+
